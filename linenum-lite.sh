@@ -52,3 +52,31 @@ show_info "DNS Servers" "grep '^nameserver' /etc/resolv.conf"
 show_info "Listening Ports" "ss -tuln"
 
 show_info "Active Connections" "ss -tun"
+
+show_info "SUID Files" "find / -perm -4000 2>/dev/null"
+
+show _info "SGID File" "find / -perm -2000 2>/dev/null"
+
+show_info "World Writable Files" "find / -type f -perm -0002 2>/dev/null"
+
+show_info "World Writable Directories " "find / -type d -perm -0002 2>/dev/null"
+ 
+show_info "Hidden Files" "find /home -name '.*' 2>/dev/null"
+
+show_info "SSH Keys" "find /home -name .ssh 2>/dev/null"
+
+show_info "PATH Variable" "echo \PATH"
+
+show_info "Current User Cron Jobs" "crontab -l 2>/dev/null"
+
+show_info "System Crontab" "cat /etc/crontab 2>/dev/null"
+
+show_info "Cron Directories" "ls -la /etc/cron* 2>/dev/null"
+
+show_info "Cron Service" "systemctl status is-active cron 2>/dev/null || systemctl is -active crond 2>/dev/null"
+
+show_info "SUDO Privileges" "sudo -l 2>/dev/null"
+
+show_info "SUDOERS Directory" "ls -la /etc/sudoers.d 2>/dev/null"
+
+
