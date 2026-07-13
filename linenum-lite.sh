@@ -79,4 +79,14 @@ show_info "SUDO Privileges" "sudo -l 2>/dev/null"
 
 show_info "SUDOERS Directory" "ls -la /etc/sudoers.d 2>/dev/null"
 
+show_info "Linux Capabilities" "getcap -r / 2>/dev/null"
 
+show_info "Environment Files (.env)" "find / -name '.env' -exec ls -l {} \; 2>/dev/null"
+
+show_info "Backup Files (.bak)" "find / -name '*.bak' 2>/dev/null"
+
+show_info "Old Configuration Files" "find / -name '*.old' 2>/dev/null"
+
+show_info "Tar Archives" "find / -name '*.tar.gz' 2>/dev/null"
+
+show_info "ZIP Archives" "find / -name '*.zip' 2>/dev/null"
