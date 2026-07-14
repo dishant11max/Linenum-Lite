@@ -10,11 +10,7 @@ BOLD='\033[1m'
 NC='\033[0m'
 START_TIME=$(date +%s)
 
-clear
 
-
-
-clear
 
 echo -e "${BLUE}"
 echo "============================================================"
@@ -27,13 +23,6 @@ echo " Version : 1.0"
 echo "============================================================"
 echo -e "${NC}"
 
-# Function to print section headers
-print_header() {
-    echo
-    echo "==================================="
-    echo "$1"
-    echo "==================================="
-}
 
 # Function to display a section
 show_info() {
@@ -51,6 +40,8 @@ show_info() {
         echo "$output"
     fi
 }
+# Function to print section header 
+
 print_section() {
 
     echo
